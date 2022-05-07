@@ -24,8 +24,23 @@ Wir wollten einen _**"Nobody"**_ designen. Der Spieler sollte das Geschlecht von
 
 ***
 
+**Das Zeitwesen: **
+
+
 Das erste Design von unserem Zeitwesen (siehe Design Doc V.1.) wurde komplett verändert. Das Wesen selbst wird nun harmloser und "squishy" dargestellt. Außerdem wurde das Design etwas versimpelt. Ein weiteres Design für das Zeitwesen wird gerade noch erstellt, da dieses später in der Story relevant sein wird (alias Sorry, wir müssen das später in der Art Bible spoilern D:)
 ![Zeitwesen_1_Skizze](https://user-images.githubusercontent.com/103375187/167253594-7b163299-a44c-46a3-9d01-00e8bbb4d8e2.png)
 ![Zeitwesen](https://user-images.githubusercontent.com/103375187/167253600-f7269ac2-42ae-4be7-88f9-53dabefb777e.png)
 ![ReZeitwesenBounce](https://user-images.githubusercontent.com/103375187/167253855-05c46f95-5284-4c00-ae4e-f0b2602ae438.gif)
+
+
+***
+
+**Das Trio:**
+
+Wir bauten ein gegnerisches Trio ein (inspiriert von Team Rocket). Alle drei unterscheiden sich durch verschiedene Farben und deren Charakteristiken.
+Vorgestellt wurde das Trio schon in unseren ersten Design Doc.
+![Gegner](https://user-images.githubusercontent.com/103375187/167254133-b2d37104-597e-4f47-9aa8-6d7db749d7fa.png)
+![PinkReCharaktergifgif](https://user-images.githubusercontent.com/103375187/167254138-3b5d1d88-64ae-4c29-87d2-f93a46d6b692.gif)
+![ReCharacter_Blaugifgif](https://user-images.githubusercontent.com/103375187/167254140-9ead4301-55d1-4acd-b7fd-d31681422da0.gif)
+![ReCharacter_Rotgifgif](https://user-images.githubusercontent.com/103375187/167254143-207a4153-8210-49d8-bc12-952211bc48db.gif)
 
