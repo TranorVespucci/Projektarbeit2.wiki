@@ -5,13 +5,13 @@
 
 Unsere Team-Mitglieder:
 
-_**Jamey Kamuf:**_ Grafik Design Ausbildung; Hobby Blender und Pixelschubser
+_**Jamey Kamuf:**_ Projekt Lead, Lead Artist
 
-_**Michelle Geggier:**_ Erfahrungen in Pixel-Art durch Global Game Jam 2022 (Artist), Projektarbeit 1 Brettspiel (Lead Artist), Hobby Zeichner
+_**Michelle Geggier:**_ Main Artist, Character Designer
 
-_**Görkem Akdeniz:**_ Game Jam (Lead Programmer), Entwicklung von Minispielen
+_**Görkem Akdeniz:**_ Vice Projekt Lead, Lead Programmer
 
-_**Mika Jürries:**_ Schulische Workshops zum Erstellen kleinerer Brett –Kartenspiele, LK Kunst
+_**Mika Jürries:**_ Game Designer, Asset Designer
 
-_**Nicolas Vogt:**_ Einführung in Logic Pro, Photoshop, Lightroom, Illustrator, Premiere
+_**Nicolas Vogt:**_ Programmer, Sound Designer, Cool Dude :)
  
