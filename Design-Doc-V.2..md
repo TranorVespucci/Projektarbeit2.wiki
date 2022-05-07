@@ -1,6 +1,6 @@
 ### Art-Style:
 
-**Erste Skizze von unserem Main-Charakter:
+**Erste Skizze von unserem Main-Charakter:**
 
 Die erste Skizze war ein normaler Nachtwächter/Wachtmann.
 
