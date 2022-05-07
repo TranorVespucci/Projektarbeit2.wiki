@@ -60,17 +60,77 @@ _Projektarbeit 2_
 
 ### Termine für Zwischenauswertungen:
 *       25.04.
-* * o   Kurzpräsentation und Diskussion: Projektskizze 
-* * o	Finalisierung und Abgabe der Projektskizze
-* 	09.05.
-* * o	Kurzpräsentation und Diskussion: Graphik und Sound-Assets, Game-Screens, Game UI und Game-Steuerung
-* * o	Finalisierung und Abgabe von Dokumenten zu Art-Style, Prinzipieller Screen- und UI Aufbau, Steuerung
-* 	13.06.
-* * o	Kurzpräsentation und Diskussion: Content- und Leveldesign anhand eines prototypisierten Levels · Anforderungen an Projekt pitch
-* * o	Finalisierung und Abgabe: Prototypisiertes Level (als Erweiterung der laufenden Game Dokumente)
-* 	20.06.
-* * o	Projekt pitch (Simulation Publisher-Pitch)
-* * o	Pitch Präsentation der einzelnen Projektgruppen
-* 	11.07. 
-* * o	Technische Zwischenpräsentation (Einsatz von Projekttools. Source-Code Architektur, Code-Beispiele, Art-Pipelines, Level- und Contenterstellungsprozess
-* * o	Technische Präsentation der einzelnen Projektgruppen
+* *     Kurzpräsentation und Diskussion: Projektskizze 
+* *     Finalisierung und Abgabe der Projektskizze
+*       09.05.
+* *     Kurzpräsentation und Diskussion: Graphik und Sound-Assets, Game-Screens, Game UI und Game-Steuerung
+* *     Finalisierung und Abgabe von Dokumenten zu Art-Style, Prinzipieller Screen- und UI Aufbau, Steuerung
+*       13.06.
+* *     Kurzpräsentation und Diskussion: Content- und Leveldesign anhand eines prototypisierten Levels · Anforderungen an Projekt pitch
+* *     Finalisierung und Abgabe: Prototypisiertes Level (als Erweiterung der laufenden Game Dokumente)
+*       20.06.
+* *     Projekt pitch (Simulation Publisher-Pitch)
+* *     Pitch Präsentation der einzelnen Projektgruppen
+*       11.07. 
+* *     Technische Zwischenpräsentation (Einsatz von Projekttools. Source-Code Architektur, Code-Beispiele, Art-Pipelines, Level- und Contenterstellungsprozess
+* *     Technische Präsentation der einzelnen Projektgruppen
+
+***
+
+### Angestrebte Ziele und Ergebnisse:
+**Setting:**
+* •	Ein gestrandeter Zeitreisender verzweifelt zurück in seine Zeit zu reisen, dabei muss er verschiedene Rätsel lösen und erlebt dabei verschiedene Abenteuer aus der Vergangenheit.
+
+
+**Story:**
+_In unserem Top-Down Dungeon Crawler möchte ein gestrandeter und verfolgter Zeitreisender zurück in seine Zeit reisen. Um dies zu erreichen, sollen die Spieler im Alter von (12 bis...) Rätsel lösen und Monster aus 5 relevanten Zeitepochen besiegen, die in 5 Unterschiedliche Level aufgeteilt sind. Zum Erschweren des Spiels werden sie von einer Gruppe (Team Rocket) verfolgt, die versucht den jeweiligen Spieler vom Abschließen der Level abzuhalten._
+
+ 
+**Regeln:**
+* •	Noch nicht klar
+
+**Mechaniken:**
+* •	Rundenbasiertes Kampfsystem, was Pokémon und Earthbound ähnelt (Simple but fun)
+* •	Overworld view wie bei Pokemon
+* •	NPC die den Spieler bei Blickkontakt angreifen
+* •	Items die dem Spieler beim Kampf behilflich sind
+* •	Truhen
+* •	Rätseln oder Labyrinth, dass dem Spiel beim Erreichen des Ziels erschwert
+* •	Wiederkehrende Story Gegner, die mit jedem Kampf stärker sind (bspw höheres Level)
+* •	Zeitwesen (Guide für den Spieler)
+
+
+**Angestrebte Teilziele oder zu bearbeitende zentrale Fragen:**
+* •	Funktionierendes Gameplay (Kampfsystem, Rätsel und Laufen)
+* •	Spaßiges Gameplay
+* •	Gut geschriebene Story
+* •	Den Spieler gefallen die Charaktere
+* •	So wenige Bugs wie nur möglich
+* •	Erfolgreiche Ästhetik 
+* •	Ein Komplettes Level
+
+
+**Notwendige Materialien, Medien, Vorkenntnisse etc.:**
+* * ◦	Designer:
+* * ◦	Word (Narrative, etc.), Power Point
+* * ◦	Artist:
+* * ◦	Aseprite
+* * ◦	Photoshop
+* * ◦	Programmer
+* * ◦	Gibt es weitere Libraries die man mit Raylib verwenden kann?
+* * ◦	Visual Studio
+* * ◦	GitHub, Discord, Google Docs
+
+
+**Zu erwartende Schwierigkeiten:**
+* * 	Die Probleme… Coding/ Physics
+* * 	Coding Anfänger 
+* * 	Collision 
+* * 	Kampfsystem
+* * 	Cutscenes
+* * 	Fünf historische Level (Ägypten, Rom, Wikinger, Maya, Japan) 
+* * 	Viele Ebenen
+* * 	Charakterdesign (zu viele?)
+* * 	Zeitaufwand
+* * 	Animation
+* * 	Rätseln
