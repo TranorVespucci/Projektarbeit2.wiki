@@ -26,4 +26,5 @@ Wir wollten einen _**"Nobody"**_ designen. Der Spieler sollte das Geschlecht von
 Das erste Design von unserem Zeitwesen (siehe Design Doc V.1.) wurde komplett verändert. Das Wesen selbst wird nun harmloser und "squishy" dargestellt. Außerdem wurde das Design etwas versimpelt. Ein weiteres Design für das Zeitwesen wird gerade noch erstellt, da dieses später in der Story relevant sein wird (alias Sorry, wir müssen das später in der Art Bible spoilern D:)
 ![Zeitwesen_1_Skizze](https://user-images.githubusercontent.com/103375187/167253594-7b163299-a44c-46a3-9d01-00e8bbb4d8e2.png)
 ![Zeitwesen](https://user-images.githubusercontent.com/103375187/167253600-f7269ac2-42ae-4be7-88f9-53dabefb777e.png)
+![ReZeitwesenBounce](https://user-images.githubusercontent.com/103375187/167253680-1b026761-7008-4ed9-a545-efeb9c90954e.gif)
 
