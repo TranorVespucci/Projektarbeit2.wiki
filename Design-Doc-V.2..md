@@ -77,7 +77,9 @@ Das UI-Design wurde abgeleitet von der Zeitmaschine die Nemo innerhalb des Spiel
 
 **Steuerung:**
 
-Für die Steuerung InGame benutzten wir die typischen PC-Gaming Steuerung. 
+Für die Steuerung InGame benutzten wir die typischen PC-Gaming Steuerung. Wir fanden es angenehmer die Gewohnheiten von typischen Emulatoren oder PC-Gamern zu übernehmen. 
+
+Im Moment beschrenken sich die wichtigsten Steuerungen auf diese (Siehe Liste). Jedoch ist das nur das erste Brainstorming, weshalb im späteren Verlauf des Spiels weitere Aktionstasten eingefügt werden.
 
 * Laufen: W/A/S/D
 * Interaktionen: F
