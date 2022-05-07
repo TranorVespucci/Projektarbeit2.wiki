@@ -141,4 +141,15 @@ _In unserem Top-Down Dungeon Crawler möchte ein gestrandeter und verfolgter Zei
 ![Screenshot 2022-05-07 133157](https://user-images.githubusercontent.com/103375187/167252394-d7cd5ff1-6872-4c6e-b61c-77958ea2af60.jpg)
 ![Screenshot 2022-05-07 133237](https://user-images.githubusercontent.com/103375187/167252414-c65806a2-7098-49c9-89be-c3639b8c0432.jpg)
 ![Screenshot 2022-05-07 133325](https://user-images.githubusercontent.com/103375187/167252446-1f71e931-7bbb-4734-81a1-db3a55aa70fc.jpg)
+![Screenshot 2022-05-07 133422](https://user-images.githubusercontent.com/103375187/167252641-58709bb9-9f1f-4928-b9af-fe22f60382f0.jpg)
+![Screenshot 2022-05-07 133952](https://user-images.githubusercontent.com/103375187/167252666-afe8cbcf-75f3-4635-af62-57dbcbde7550.jpg)
+
+
+***
+
+### Erste Skizzen:
+![Screenshot 2022-05-07 134130](https://user-images.githubusercontent.com/103375187/167252718-105a7f15-2a4c-4ff5-9f52-7aa23b6f8cc0.jpg)
+![Screenshot 2022-05-07 134153](https://user-images.githubusercontent.com/103375187/167252729-cfe48ee3-1a6c-43aa-95cb-60860acb221e.jpg)
+![Screenshot 2022-05-07 134214](https://user-images.githubusercontent.com/103375187/167252748-0cdaa297-721d-4a38-94fc-4d80b8e31714.jpg)
+![Screenshot 2022-05-07 134232](https://user-images.githubusercontent.com/103375187/167252749-be26227c-3b99-4e09-a398-42240fceeb39.jpg)
 
