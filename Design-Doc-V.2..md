@@ -48,8 +48,13 @@ Vorgestellt wurde das Trio schon in unseren ersten Design Doc.
 
 ***
 
-Unser Team hat sich für ein 16:9 Format entschieden. 
+**Level-Design Skizze:**
+
+
+Unser Team hat sich für ein _**16:9 Format**_ entschieden. 
 Hierfür machten wir schonmal eine erste Skizze wie z.B. das erste Level aussehen könnte.
 _(P.S. Das ist nur der Start des ersten Levels! Das Level selbst befindet sich innerhalb der Pyramide)_
+
+
 ![ÄgyptenScribble](https://user-images.githubusercontent.com/103375187/167254250-6ec5f460-400d-4403-88d4-411d153c3436.png)
 
