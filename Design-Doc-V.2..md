@@ -72,3 +72,15 @@ Das UI-Design wurde abgeleitet von der Zeitmaschine die Nemo innerhalb des Spiel
 ![ScreenDesignInventory1](https://user-images.githubusercontent.com/103375187/167254445-d2e085d0-1ba4-4435-9e09-a587b950670e.png)
 ![ScreenDesignInventory2](https://user-images.githubusercontent.com/103375187/167254449-3d4d3b74-dd04-4906-9372-6155b0d5e517.png)
 
+
+***
+
+**Steuerung:**
+
+Für die Steuerung InGame benutzten wir die typischen PC-Gaming Steuerung. 
+
+* Laufen: W/A/S/D
+* Interaktionen: F
+* Pause/Menü: ESC
+* Inventar: I
+* ALT+F4: Zum Rage Quitten
