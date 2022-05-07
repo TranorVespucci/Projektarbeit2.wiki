@@ -2,6 +2,8 @@
 
 ### Unser Artstyle ist inspiriert von Pokemon Generation 5. 
 
+***
+
 
 **Erste Skizze von unserem Main-Charakter:**
 
