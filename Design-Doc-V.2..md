@@ -45,3 +45,11 @@ Vorgestellt wurde das Trio schon in unseren ersten Design Doc.
 ![ReCharacter_Blaugifgif](https://user-images.githubusercontent.com/103375187/167254140-9ead4301-55d1-4acd-b7fd-d31681422da0.gif)
 ![ReCharacter_Rotgifgif](https://user-images.githubusercontent.com/103375187/167254143-207a4153-8210-49d8-bc12-952211bc48db.gif)
 
+
+***
+
+Unser Team hat sich für ein 16:9 Format entschieden. 
+Hierfür machten wir schonmal eine erste Skizze wie z.B. das erste Level aussehen könnte.
+_(P.S. Das ist nur der Start des ersten Levels! Das Level selbst befindet sich innerhalb der Pyramide)_
+![ÄgyptenScribble](https://user-images.githubusercontent.com/103375187/167254250-6ec5f460-400d-4403-88d4-411d153c3436.png)
+
