@@ -11,7 +11,7 @@ _**Michelle Geggier:**_ Main Artist, Character Designer
 
 _**Görkem Akdeniz:**_ Vice Projekt Lead, Lead Programmer
 
-_**Mika Jürries:**_ Game Designer, Asset Designer
+_**Mika Jürries:**_ Game Designer, Artist, Asset Designer
 
 _**Nicolas Vogt:**_ Programmer, Sound Designer, Cool Dude :)
  
