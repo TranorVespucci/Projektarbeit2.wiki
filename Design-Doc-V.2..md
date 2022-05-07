@@ -60,3 +60,15 @@ _(P.S. Das ist nur der Start des ersten Levels! Das Level selbst befindet sich i
 
 ![ÄgyptenScribble](https://user-images.githubusercontent.com/103375187/167254250-6ec5f460-400d-4403-88d4-411d153c3436.png)
 
+
+***
+
+**UI-Aufbau:**
+
+Das UI-Design wurde abgeleitet von der Zeitmaschine die Nemo innerhalb des Spiels benutzt. So wollten wir eine direkte Verknüpfung zwischen dem Menü und dem Spiel bringen. Somit wurde das Menü der eigentlichen Zeitmaschine (Armband) übernommen und weiter benutzt.
+
+
+![ScreenDesignMenue](https://user-images.githubusercontent.com/103375187/167254440-24615ee8-5c93-4b07-b1f9-5fb1ffee336d.png)
+![ScreenDesignInventory1](https://user-images.githubusercontent.com/103375187/167254445-d2e085d0-1ba4-4435-9e09-a587b950670e.png)
+![ScreenDesignInventory2](https://user-images.githubusercontent.com/103375187/167254449-3d4d3b74-dd04-4906-9372-6155b0d5e517.png)
+
