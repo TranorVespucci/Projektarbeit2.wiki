@@ -111,15 +111,15 @@ _In unserem Top-Down Dungeon Crawler möchte ein gestrandeter und verfolgter Zei
 
 
 **Notwendige Materialien, Medien, Vorkenntnisse etc.:**
-* * ◦	Designer:
-* * ◦	Word (Narrative, etc.), Power Point
-* * ◦	Artist:
-* * ◦	Aseprite
-* * ◦	Photoshop
-* * ◦	Programmer
-* * ◦	Gibt es weitere Libraries die man mit Raylib verwenden kann?
-* * ◦	Visual Studio
-* * ◦	GitHub, Discord, Google Docs
+* * 	Designer:
+* * 	Word (Narrative, etc.), Power Point
+* * 	Artist:
+* * 	Aseprite
+* * 	Photoshop
+* * 	Programmer
+* * 	Gibt es weitere Libraries die man mit Raylib verwenden kann?
+* * 	Visual Studio
+* * 	GitHub, Discord, Google Docs
 
 
 **Zu erwartende Schwierigkeiten:**
