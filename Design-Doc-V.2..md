@@ -20,3 +20,10 @@ Wir wollten einen _**"Nobody"**_ designen. Der Spieler sollte das Geschlecht von
 ![Nemo1](https://user-images.githubusercontent.com/103375187/167253199-9b926b9b-aae6-4c09-91c4-5f8f8ef89bdd.png)
 ![Nemo2](https://user-images.githubusercontent.com/103375187/167253204-e5081151-2e00-4c31-87f8-e9e255db4841.png)
 
+
+***
+
+Das erste Design von unserem Zeitwesen (siehe Design Doc V.1.) wurde komplett verändert. Das Wesen selbst wird nun harmloser und "squishy" dargestellt. Außerdem wurde das Design etwas versimpelt. Ein weiteres Design für das Zeitwesen wird gerade noch erstellt, da dieses später in der Story relevant sein wird (alias Sorry, wir müssen das später in der Art Bible spoilern D:)
+![Zeitwesen_1_Skizze](https://user-images.githubusercontent.com/103375187/167253594-7b163299-a44c-46a3-9d01-00e8bbb4d8e2.png)
+![Zeitwesen](https://user-images.githubusercontent.com/103375187/167253600-f7269ac2-42ae-4be7-88f9-53dabefb777e.png)
+
