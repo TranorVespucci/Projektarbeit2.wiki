@@ -2,8 +2,8 @@
 
 **Erste Skizze von unserem Main-Charakter:
 
-Name: Nemo
-Gender: Geschlechtlos
+* Name: Nemo
+* Gender: Geschlechtlos
 
 Wir wollten einen "Nobody" designen. Der Spieler sollte das Geschlecht von Nemo selbst bestimmen dürfen und somit sich selbst in unseren Main-Charakter wieder finden.
 
