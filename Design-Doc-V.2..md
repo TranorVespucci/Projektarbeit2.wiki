@@ -2,13 +2,21 @@
 
 **Erste Skizze von unserem Main-Charakter:
 
-* Name: Nemo
-* Gender: Geschlechtlos
-
-Wir wollten einen _**"Nobody"**_ designen. Der Spieler sollte das Geschlecht von Nemo selbst bestimmen dürfen und somit sich selbst in unseren Main-Charakter wieder finden.
-
 Die erste Skizze war ein normaler Nachtwächter/Wachtmann.
 
 
 ![Screenshot 2022-05-07 134634](https://user-images.githubusercontent.com/103375187/167253031-bf726c6d-5e97-436a-b08f-8b635fa8a601.jpg)
+
+
+***
+
+Da unser Team sich dann für einen Geschlechtlosen Charakter entschieden hat und die Story mehr in die Tiefe ging wurde das Design verbessert.
+
+* Name: Nemo
+* Gender: Geschlechtlos
+
+Wir wollten einen _**"Nobody"**_ designen. Der Spieler sollte das Geschlecht von Nemo selbst bestimmen dürfen und somit sich selbst in unseren Main-Charakter wieder finden. Das Nemo-Design sollte dem Image eines Nobody wiederspiegeln, weshalb die Farben von Nemo auf der Farbpalette nur ins grau/schwarz/weiß geht. Das einzig farbige sind Nemos Haare um einen "natürlicheren" Effekt zu haben.
+
+![Nemo1](https://user-images.githubusercontent.com/103375187/167253199-9b926b9b-aae6-4c09-91c4-5f8f8ef89bdd.png)
+![Nemo2](https://user-images.githubusercontent.com/103375187/167253204-e5081151-2e00-4c31-87f8-e9e255db4841.png)
 
