@@ -40,6 +40,8 @@ Das erste Design von unserem Zeitwesen (siehe Design Doc V.1.) wurde komplett ve
 
 Wir bauten ein gegnerisches Trio ein (inspiriert von Team Rocket). Alle drei unterscheiden sich durch verschiedene Farben und deren Charakteristiken.
 Vorgestellt wurde das Trio schon in unseren ersten Design Doc.
+
+
 ![Gegner](https://user-images.githubusercontent.com/103375187/167254133-b2d37104-597e-4f47-9aa8-6d7db749d7fa.png)
 ![PinkReCharaktergifgif](https://user-images.githubusercontent.com/103375187/167254138-3b5d1d88-64ae-4c29-87d2-f93a46d6b692.gif)
 ![ReCharacter_Blaugifgif](https://user-images.githubusercontent.com/103375187/167254140-9ead4301-55d1-4acd-b7fd-d31681422da0.gif)
