@@ -40,3 +40,28 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * Etc. 
 
 
+***
+
+### 14.04.2022
+* Gruppentreffen Discord (17:45 Uhr)
+* * Sammlung von allen Ideen (erstes Narrativ Brainstorming)
+* * Wichtige Fragen besprechen
+> * Welche Welten werden gebraucht/benutzt?
+> * Welche Idee steckt dahinter?
+> * …
+ 
+* Brainstorming für die Narrative Geschichte
+* * Backstory der Welten
+> * * Ägypten (Tutorial World)
+> * * * Dungeon, Pyramide
+> * * Rom
+> * * * Germanien
+> * * Wikinger
+> * * * Auf dem Wasser/Schiff Kampf
+> * * Maya
+> * * * Tempel
+> * * Japan
+> * * * Letzter Aufstand der Samurai
+* * Backstory mancher NPCs(?)
+* * Kampfsystem
+* * Item/Lootbag(?), etc.
