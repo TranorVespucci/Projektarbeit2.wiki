@@ -8,9 +8,9 @@ _**08.04.2022**_
 * * Definition von Dungeon Crawler
 * *  Brainstorming (Ideensammlung)
 * * Idee Organisation (Siehe Google Doc)
-1. * Rot = Nicht übernommen
-1. * Gelb = Zum Besprechen
-1. * Grün = Gute Idee (oder bestimmte Teile übernehmen)
+> 1.  Rot = Nicht übernommen
+> 1.  Gelb = Zum Besprechen
+> 1.  Grün = Gute Idee (oder bestimmte Teile übernehmen)
 * * Fragen erstellen für den Dozent
 * * Discord und WhatsApp für die Gruppe
 * * Organisation
