@@ -215,3 +215,30 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 ![Armband](https://user-images.githubusercontent.com/103375187/167307821-38e02a54-63e5-4807-8df3-22d4bfacbc0f.png)
 ![ÄgyptenScribble](https://user-images.githubusercontent.com/103375187/167307822-0a9f6a25-2a22-44cf-aab5-721f2fc5061d.png)
 
+
+***
+
+### 06.05.2022
+* Gruppentreffen VR-LAB 10 Uhr
+* * Einzelne Updates der Gruppenmitglieder
+* * _**Michelle (Präsi der Updates)**_
+> * * Erste Gegner Designs
+> * * Neue Laufanimation der Charaktere
+> * * Brainstorming der Teilgegner
+* * _**Mika**_
+> * * Waffen Assets
+> * * Doc Bearbeitung
+* * _**Nick und Görkem**_
+> * * Erster Test einer Lauf und Kamera Coding
+* * _**Jamey**_
+> * * Scribble der Teilassets
+> * * Erstes Scribble des Ägyptenlevel
+* * _**Art Team**_
+> * * Docs Besprechung und Verbesserung
+* * _**Team Besprechung**_
+> * * Steuerung des Games
+> * * Laufen: W/A/S/D
+> * * Interaktionen: F
+> * * Pause/Menü: ESC
+> * * Inventar: I
+> * * ALT+F4 ZUM RAGE QUITTEN
