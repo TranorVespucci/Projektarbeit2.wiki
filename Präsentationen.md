@@ -9,6 +9,8 @@ Präsentation V.2.
 (P.P.S Schrift/Typo für Überschriften ist "Stereofidelic")
 [stereofidelic.zip](https://github.com/TranorVespucci/Projektarbeit2/files/8647123/stereofidelic.zip)
 
-[Custodia_Doc_2_Prasentation.pdf](https://github.com/TranorVespucci/Projektarbeit2/files/8647120/Custodia_Doc_2_Prasentation.pdf)
+[Custodia_Doc_2_Prasentation.pdf](https://github.com/TranorVespucci/Projektarbeit2/files/8647133/Custodia_Doc_2_Prasentation.pdf)
+
+
 [Custodia_Doc_2_Prasentation.pptx](https://github.com/TranorVespucci/Projektarbeit2/files/8647125/Custodia_Doc_2_Prasentation.pptx)
 
