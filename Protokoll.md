@@ -80,3 +80,16 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * * Haupt Besprechung am Freitag (?)
 * * Neues Treffen am Samstag vereinbart
 > * * Uhrzeit noch unbestimmt (Preference Morgens)
+
+***
+
+### 23.04.2022
+* Gruppentreffen Discord (10-11 Uhr)
+* * Upgrades von Informationen
+* * Word + PowerPoint
+> * * Aktualisierung
+> * * Bearbeitung
+* * Zeichnungen für das Team
+> * * Skizziert (Siehe Bild)
+> * * Fertig gestellt
+* * Neues Treffen vereinbart (Sonntag 16 Uhr)
