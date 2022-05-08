@@ -67,10 +67,13 @@ _(P.S. Das ist nur der Start des ersten Levels! Das Level selbst befindet sich i
 
 Für das Ägypten-Level benutzen wir eine Farbpalette von 8 Farben (Siehe Bild) und probierten in Aseprite schon erste Tiles.
 
-<img width="342" alt="Ägypten" src="https://user-images.githubusercontent.com/103375187/167299311-69184a01-ae1c-4aeb-bd1e-c9c029429da4.png">
-![Sprite-0001](https://user-images.githubusercontent.com/103375187/167299316-b3de4716-0562-4d46-afc4-a51364a719b4.gif)
-![Sprite-0002](https://user-images.githubusercontent.com/103375187/167299317-391cfb14-961e-4360-98a9-dd2c2919c42e.png)
-![Sprite-0003](https://user-images.githubusercontent.com/103375187/167299319-e5b78a72-d15e-4630-b027-8d3e29808acf.png)
+
+<img width="342" alt="Ägypten" src="https://user-images.githubusercontent.com/103375187/167299336-1e1d0f2f-1962-44be-a8dc-fd1d157e6c18.png">
+
+![Sprite-0001](https://user-images.githubusercontent.com/103375187/167299339-6b504e9a-f0bf-4ae4-be40-cc87498be56d.gif)
+
+![Sprite-0002](https://user-images.githubusercontent.com/103375187/167299341-6e030332-3f71-4c57-9055-05b1c85118e9.png)
+![Sprite-0003](https://user-images.githubusercontent.com/103375187/167299343-be344403-62c1-4c3f-8faf-ceacb7572d5a.png)
 
 
 
