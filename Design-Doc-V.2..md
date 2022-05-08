@@ -71,7 +71,6 @@ Für das Ägypten-Level benutzen wir eine Farbpalette von 8 Farben (Siehe Bild) 
 <img width="342" alt="Ägypten" src="https://user-images.githubusercontent.com/103375187/167299336-1e1d0f2f-1962-44be-a8dc-fd1d157e6c18.png">
 
 ![Sprite-0001](https://user-images.githubusercontent.com/103375187/167299339-6b504e9a-f0bf-4ae4-be40-cc87498be56d.gif)
-
 ![Sprite-0002](https://user-images.githubusercontent.com/103375187/167299341-6e030332-3f71-4c57-9055-05b1c85118e9.png)
 ![Sprite-0003](https://user-images.githubusercontent.com/103375187/167299343-be344403-62c1-4c3f-8faf-ceacb7572d5a.png)
 
