@@ -188,3 +188,30 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 
 ![2](https://user-images.githubusercontent.com/103375187/167307742-51d199b0-7664-47e9-9a58-7d5e76253ba7.png)
 
+
+***
+
+### 03.05.2022
+* _**Jamey**_
+> * Titelbild beendet
+> * BIS AUF DAS ARMBAND
+> * Design noch unbestimmt
+
+![3](https://user-images.githubusercontent.com/103375187/167307786-6759149e-1fa6-4925-adb3-f317fd4b2c2a.png)
+![4](https://user-images.githubusercontent.com/103375187/167307789-759b91ac-d568-4c4c-9d23-2295d16dd76a.png)
+
+
+***
+
+
+### 05.05.2022
+* _**Jamey**_
+> * Scribble für Armband
+> * Moderne und Altmodische Version (?)
+> * Scribble für Ägypten-Level
+> * NUR DER START
+> * 16:9 Größe
+
+![Armband](https://user-images.githubusercontent.com/103375187/167307821-38e02a54-63e5-4807-8df3-22d4bfacbc0f.png)
+![ÄgyptenScribble](https://user-images.githubusercontent.com/103375187/167307822-0a9f6a25-2a22-44cf-aab5-721f2fc5061d.png)
+
