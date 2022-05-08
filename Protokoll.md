@@ -120,3 +120,11 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * * Game-Loop verändern
 > * * Zeitreise-Guide gut in die Story mit einbringen (nicht nur Tutorial)
 > * * Pitch aktualisieren dass es Rundenbasiert ist
+
+***
+
+### 26.02.2022
+* Görkem
+* * 19:00 - 21:00 Uhr
+> * * Erste Tests mit Charakter Movement
+> * * Einführung von Tilemap in Raylib
