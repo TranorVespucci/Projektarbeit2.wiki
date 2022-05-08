@@ -155,3 +155,36 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * Character Sheets fertig gestellt
 * _**Jamey**_
 > * Moodboards für einzelne Welten erstellt
+
+***
+
+### 29.02.2022
+* Treffen VR-LAB 10:00 Uhr
+> * Erstes Story Doc besprochen
+> * Designs des Trios abgesegnet
+> * Design Doc Informationen besprochen
+
+***
+
+### 01.05.2022
+* _**Jamey**_
+> * Design Doc Titelbild gescribbelt
+> * Inspiriert vom Wanderer
+> * Erstes Coloring/Shading (Ebene 1 Steine)
+
+
+![ScribbleTitelbild](https://user-images.githubusercontent.com/103375187/167307710-c742472f-5570-49ad-8d22-303ad0152e0e.png)
+![1](https://user-images.githubusercontent.com/103375187/167307716-ee5126d0-5d81-4e58-a890-b5de1b50dc83.png)
+
+
+***
+
+
+### 02.05.2022
+* _**Jamey**_
+> * Titelbild colored
+> * Berge und Steine fertig
+> * Himmel begonne
+
+![2](https://user-images.githubusercontent.com/103375187/167307742-51d199b0-7664-47e9-9a58-7d5e76253ba7.png)
+
