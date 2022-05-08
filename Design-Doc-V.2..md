@@ -70,7 +70,15 @@ Für das Ägypten-Level benutzen wir eine Farbpalette von 8 Farben (Siehe Bild) 
 
 <img width="342" alt="Ägypten" src="https://user-images.githubusercontent.com/103375187/167299336-1e1d0f2f-1962-44be-a8dc-fd1d157e6c18.png">
 
+
+Wie bei den Charakteren versuchten wir uns schon an Animationen für Tiles wie bei diesem Sand/Wüsten Tile. (Die Animation ist noch nicht flüßig, weswegen diese noch in Bearbeitung ist!)
+
 ![Sprite-0001](https://user-images.githubusercontent.com/103375187/167299339-6b504e9a-f0bf-4ae4-be40-cc87498be56d.gif)
+
+
+Wir versuchen uns nur auf die Farbpalette zu beschränken! Diese Tiles sind noch nicht offizielle in unserem Spiel. 
+(Alias wir müssen noch viel lernen :T )
+
 ![Sprite-0002](https://user-images.githubusercontent.com/103375187/167299341-6e030332-3f71-4c57-9055-05b1c85118e9.png)
 ![Sprite-0003](https://user-images.githubusercontent.com/103375187/167299343-be344403-62c1-4c3f-8faf-ceacb7572d5a.png)
 
