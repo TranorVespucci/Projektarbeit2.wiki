@@ -65,6 +65,13 @@ _(P.S. Das ist nur der Start des ersten Levels! Das Level selbst befindet sich i
 
 ![ÄgyptenScribble](https://user-images.githubusercontent.com/103375187/167254250-6ec5f460-400d-4403-88d4-411d153c3436.png)
 
+Für das Ägypten-Level benutzen wir eine Farbpalette von 8 Farben (Siehe Bild) und probierten in Aseprite schon erste Tiles.
+
+<img width="342" alt="Ägypten" src="https://user-images.githubusercontent.com/103375187/167299275-37ae0afb-5b76-45c3-bce6-4bfb09f8b8d1.png">
+![Sprite-0001](https://user-images.githubusercontent.com/103375187/167299279-f14ef402-1892-4937-902b-4bc8c9c5707e.gif)
+![Sprite-0002](https://user-images.githubusercontent.com/103375187/167299282-a93d6c9c-39b2-4990-bac0-71b03c1cdcd9.png)
+![Sprite-0003](https://user-images.githubusercontent.com/103375187/167299288-e0656936-c4c4-4271-a74a-2c09aeb2c575.png)
+
 
 ***
 
