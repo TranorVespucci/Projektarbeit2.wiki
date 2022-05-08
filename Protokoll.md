@@ -124,7 +124,7 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 ***
 
 ### 26.02.2022
-* Görkem
+* _**Görkem**_
 * * 19:00 - 21:00 Uhr
 > * * Erste Tests mit Charakter Movement
 > * * Einführung von Tilemap in Raylib
@@ -135,7 +135,8 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 * _**Jamey**_
 > * Erstes Scribble für den Main Character
 > * Asprite und Photoshop
-*  
+
+
 * _**Görkem + Nick + Michelle**_
 > * 12:25 - 17:30 Uhr Meeting
 > * Story und Combat Besprechung
