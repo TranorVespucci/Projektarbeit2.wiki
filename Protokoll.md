@@ -20,7 +20,6 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 
 ***
 
-
 ### 11.04.2022
 * Gruppentreffen 13 Uhr (T111/T112)
 * * Rollenverteilung
@@ -30,3 +29,14 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * * Mika: Level Designer / Designer
 > * * Jamey: Lead Artist / Project Lead
 * * Game Designer (volle Gruppe)
+
+
+* Ideen an Andreas + Christoph gepitched
+* * Cells at Work oder Historische Idee favorisiert
+1. * Gut oder Schlecht?
+1. * Was nun nehmen?
+1. * Wo liegen die Stärken/Schwächen von den Ideen?
+1. * Programmieren einfach oder komplex ja/nein?
+1. * Etc. 
+
+
