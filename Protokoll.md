@@ -108,3 +108,15 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 * * Präsentation-Sprecher bestimmt
 * * Team-Updates geben
 * * _**Docs abgeschickt (16:42 Uhr)**_
+
+***
+
+### 25.04.2022
+* Erste Präsentation (14 Uhr)
+* * Feedback der Professoren
+> * * Vielleicht doch zu viele Welten (?)
+> * * Wie handhaben das die Artist?
+> * * Die Story so anpassen, dass vielleicht nicht so viele Welten benötigt werden
+> * * Game-Loop verändern
+> * * Zeitreise-Guide gut in die Story mit einbringen (nicht nur Tutorial)
+> * * Pitch aktualisieren dass es Rundenbasiert ist
