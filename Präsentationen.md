@@ -3,10 +3,10 @@
 [Elevator-Pitch Projektarbeit 2.pdf](https://github.com/TranorVespucci/Projektarbeit2/files/8645033/Elevator-Pitch.Projektarbeit.2.pdf)
 
 
-Präsentation V.2.
+### Präsentation V.2.
 
-(P.S. GIF SIND NICHT BEWEGLICH IN EINER PDF! und die Powerpoint enthält eine Schrift die erst installiert werden muss um angezeigt zu werden!)
-(P.P.S Schrift/Typo für Überschriften ist "Stereofidelic")
+_**(P.S. GIF SIND NICHT BEWEGLICH IN EINER PDF! und die Powerpoint enthält eine Schrift die erst installiert werden muss um angezeigt zu werden!)**_
+_**(P.P.S Schrift/Typo für Überschriften ist "Stereofidelic")**_
 [stereofidelic.zip](https://github.com/TranorVespucci/Projektarbeit2/files/8647123/stereofidelic.zip)
 
 [Custodia_Doc_2_Prasentation.pdf](https://github.com/TranorVespucci/Projektarbeit2/files/8647133/Custodia_Doc_2_Prasentation.pdf)
