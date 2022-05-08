@@ -71,12 +71,12 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 ### 20.04.2022
 * Gruppentreffen Discord (15 Uhr)
 * * Elevator-Pitch
-> * * * Besprechung der Inhalte und Informationssammlung
-> * * * Bearbeitung der Präsentation
-> * * * Moodboards überarbeiten
-> * * * Team + Rollen Besprechung
+> * * Besprechung der Inhalte und Informationssammlung
+> * * Bearbeitung der Präsentation
+> * * Moodboards überarbeiten
+> * * Team + Rollen Besprechung
 * * Word-Dokument
-> * * * Kleine Besprechung
-> * * * Haupt Besprechung am Freitag (?)
+> * * Kleine Besprechung
+> * * Haupt Besprechung am Freitag (?)
 * * Neues Treffen am Samstag vereinbart
-> * * * Uhrzeit noch unbestimmt (Preference Morgens)
+> * * Uhrzeit noch unbestimmt (Preference Morgens)
