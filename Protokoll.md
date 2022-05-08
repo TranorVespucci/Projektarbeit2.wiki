@@ -5,7 +5,7 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 
 ### 08.04.2022
 * Gruppentreffen 13 Uhr (VR-LAB)
- * Definition von Dungeon Crawler
+* * Definition von Dungeon Crawler
 * *  Brainstorming (Ideensammlung)
 * * Idee Organisation (Siehe Google Doc)
 > 1.  Rot = Nicht übernommen
@@ -17,3 +17,16 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 * * Gruppen Updates
 * * Etc.
 * * Github aufgemacht für alle
+
+***
+
+
+### 11.04.2022
+* Gruppentreffen 13 Uhr (T111/T112)
+* * Rollenverteilung
+> * * Görkem: Project Lead / Lead Programmer
+> * * Nick: Programmer / Sound Music / Level Designer (?)
+> * * Michelle: Artist / Animationen
+> * * Mika: Level Designer / Designer
+> * * Jamey: Lead Artist / Project Lead
+* * Game Designer (volle Gruppe)
