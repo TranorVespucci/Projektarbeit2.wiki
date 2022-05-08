@@ -31,6 +31,8 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 * * Game Designer (volle Gruppe)
 
 
+
+
 * Ideen an Andreas + Christoph gepitched
 * * Cells at Work oder Historische Idee favorisiert
 > * Gut oder Schlecht?
