@@ -233,7 +233,7 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 * * _**Jamey**_
 > * * Scribble der Teilassets
 > * * Erstes Scribble des Ägyptenlevel (Siehe Design Doc)
-* * _**Art Team**_
+* * Art Team
 > * * Docs Besprechung und Verbesserung
 * * Team Besprechung
 > * * Steuerung des Games
