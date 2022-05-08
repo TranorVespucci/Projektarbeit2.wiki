@@ -222,8 +222,8 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 * Gruppentreffen VR-LAB 10 Uhr
 * * Einzelne Updates der Gruppenmitglieder
 * * _**Michelle (Präsi der Updates)**_
-> * * Erste Gegner Designs (Siehe Design Doc)
-> * * Neue Laufanimation der Charaktere (Siehe Design Doc)
+> * * Erste Gegner Designs **(Siehe Design Doc)**
+> * * Neue Laufanimation der Charaktere **(Siehe Design Doc)**
 > * * Brainstorming der Teilgegner
 * * _**Mika**_
 > * * Waffen Assets
@@ -232,7 +232,7 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * * Erster Test einer Lauf und Kamera Coding
 * * _**Jamey**_
 > * * Scribble der Teilassets
-> * * Erstes Scribble des Ägyptenlevel (Siehe Design Doc)
+> * * Erstes Scribble des Ägyptenlevel **(Siehe Design Doc)**
 * * Art Team
 > * * Docs Besprechung und Verbesserung
 * * Team Besprechung
