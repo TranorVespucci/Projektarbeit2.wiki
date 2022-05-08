@@ -107,4 +107,4 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * * Word Doc bearbeiten und kontrollieren
 * * Präsentation-Sprecher bestimmt
 * * Team-Updates geben
-_*** * Docs abgeschickt (16:42 Uhr)**_
+* * _**Docs abgeschickt (16:42 Uhr)**_
