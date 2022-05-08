@@ -5,7 +5,7 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 
 ### 08.04.2022
 * Gruppentreffen 13 Uhr (VR-LAB)
-* * Definition von Dungeon Crawler
+ * Definition von Dungeon Crawler
 * *  Brainstorming (Ideensammlung)
 * * Idee Organisation (Siehe Google Doc)
 > 1.  Rot = Nicht übernommen
