@@ -97,3 +97,14 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 ![Team_Together_Skizze](https://user-images.githubusercontent.com/103375187/167307341-c2b2ecef-252d-4a6e-beb0-48a56efd0d38.png)
 ![Team_Together](https://user-images.githubusercontent.com/103375187/167307346-c364ab37-47d8-4b10-9c94-9d0987cda079.png)
 
+
+***
+
+### 24.04.2022
+* Kurzes Gruppentreffen Discord (16 Uhr)
+* * Besprechung der Docs
+> * * Präsentation heute fertiggestellt (Team-Bilder eingefügt)
+> * * Word Doc bearbeiten und kontrollieren
+* * Präsentation-Sprecher bestimmt
+* * Team-Updates geben
+_*** * Docs abgeschickt (16:42 Uhr)**_
