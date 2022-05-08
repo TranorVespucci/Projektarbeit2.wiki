@@ -222,8 +222,8 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 * Gruppentreffen VR-LAB 10 Uhr
 * * Einzelne Updates der Gruppenmitglieder
 * * _**Michelle (Präsi der Updates)**_
-> * * Erste Gegner Designs
-> * * Neue Laufanimation der Charaktere
+> * * Erste Gegner Designs (Siehe Design Doc)
+> * * Neue Laufanimation der Charaktere (Siehe Design Doc)
 > * * Brainstorming der Teilgegner
 * * _**Mika**_
 > * * Waffen Assets
@@ -232,7 +232,7 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * * Erster Test einer Lauf und Kamera Coding
 * * _**Jamey**_
 > * * Scribble der Teilassets
-> * * Erstes Scribble des Ägyptenlevel
+> * * Erstes Scribble des Ägyptenlevel (Siehe Design Doc)
 * * _**Art Team**_
 > * * Docs Besprechung und Verbesserung
 * * _**Team Besprechung**_
@@ -242,3 +242,21 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * * Pause/Menü: ESC
 > * * Inventar: I
 > * * ALT+F4 ZUM RAGE QUITTEN
+
+***
+
+### 07.05.2022
+* Teamtreffen in Discord (13 Uhr)
+* * Github Aufbereitung
+* * Coding Problemlösung
+> * * Movement mit Sprites funktioniert
+> * * Erster Testrun
+
+***
+
+### 08.05.2022
+* Github Aufbereitung
+> * Protokoll in Github einfügen
+> * Design Doc aktualisieren
+* Präsentation für Montag vorbereitung
+> * In Github gestellt
