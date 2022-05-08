@@ -93,3 +93,7 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * * Skizziert (Siehe Bild)
 > * * Fertig gestellt
 * * Neues Treffen vereinbart (Sonntag 16 Uhr)
+
+![Team_Together_Skizze](https://user-images.githubusercontent.com/103375187/167307341-c2b2ecef-252d-4a6e-beb0-48a56efd0d38.png)
+![Team_Together](https://user-images.githubusercontent.com/103375187/167307346-c364ab37-47d8-4b10-9c94-9d0987cda079.png)
+
