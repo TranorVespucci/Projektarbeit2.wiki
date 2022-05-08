@@ -136,7 +136,22 @@ _**Dieses Protokoll wird durch den Project Lead erstellt. Den Status unserer Pro
 > * Erstes Scribble für den Main Character
 > * Asprite und Photoshop
 
-
 * _**Görkem + Nick + Michelle**_
 > * 12:25 - 17:30 Uhr Meeting
 > * Story und Combat Besprechung
+
+***
+
+### 28.04.2022
+* _**Michelle + Jamey**_
+> * Kleines Treffen in der Uni (10:00 - 11:30 Uhr)
+> * Brainstorming
+> * Map Ideen
+> * Character Ideen
+> * Art Bible besprochen
+* _**Michelle**_
+> * Zeichnung der Main Gegner
+> * Pixel Animation fertig gestellt
+> * Character Sheets fertig gestellt
+* _**Jamey**_
+> * Moodboards für einzelne Welten erstellt
